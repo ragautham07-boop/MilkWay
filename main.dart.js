@@ -103462,7 +103462,7 @@ F(a){var s=null,r=A.l3(s,B.a6L),q=A.b([A.U(this.c,s,s,s,s,s,s,s)],t.p)
 if(this.d)q.push(A.f0(B.kf,$.hu().gpG(),s))
 return A.ic(r,s,A.d5(A.bn(q,B.o,B.m,B.ah),s,s),s,s,s)}}
 A.vT.prototype={
-F(a){var s=A.aU8("assets/images/milkway_logo.png",null,B.j2,B.p9,this.c?54:36)
+F(a){var s=A.aU8("assets/images/milkway_logo.png",null,B.j2,B.p9,this.c?220:150)
 return s}}
 A.eY.prototype={
 F(a){var s=null,r=A.bm(17)
