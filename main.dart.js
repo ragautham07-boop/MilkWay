@@ -61526,7 +61526,7 @@ if(a0.a.ok==null)h.push(k)
 a3=A.iy(A.cc(new A.b_(m,A.bv(h,B.o,B.jt,B.ag,0),a1),q,a1),a1,a1,B.c7,!0,a2,a1,a1,B.aQ)
 if(a4.ad(t.U2)==null){a2=a0.a
 a2=a2.Q
-a3=A.ie(B.cq,A.b([a3,A.aP_(0,a2==null?A.bK(a1,a1,B.n,a1,a1,B.Gf,a1,1,a1,a1,a1,a1,a1):a2,a1,a1,0,0,a1,a1)],l),B.t,B.bE,a1)}a0.a.toString
+a3=A.ie(B.cq,A.b([a3,A.aP_(0,a2==null?A.bK(a1,a1,B.n,a1,a1,B.Ge,a1,1,a1,a1,a1,a1,a1):a2,a1,a1,0,0,a1,a1)],l),B.t,B.bE,a1)}a0.a.toString
 a2=A.aB(t.R)
 if(!a0.gmG())a2.D(0,B.u)
 g=A.c3(B.d9,a2,t.Pb)
@@ -103459,7 +103459,7 @@ return A.bK(s,this.c,B.n,s,s,new A.bt(B.k,s,A.dL(B.aA,1),r,s,s,B.J),s,s,s,B.b0,s
 A.We.prototype={
 F(a){var s=null,r=A.bB(a,B.ei,t.w).w.a.a>=760,q=t.p,p=new A.eZ(A.bn(A.b([B.py,B.DK,A.U("Choose how to sign in",s,s,s,A.L(a).ok.r,B.dr,s,s),B.ck,this.Lc(a,"Admin Login",B.MY,"admin"),this.Lc(a,"Delivery Staff Login",B.N0,"staff"),this.Lc(a,"Customer Login",B.rC,"customer"),B.bi,A.f1(B.a74,new A.aus(a),s)],q),B.cv,B.m,B.ag),s),o=B.q.pp(0.22),n=r?950:430
 q=r?A.bv(A.b([A.bU(A.bn(B.R2,B.a5,B.m,B.ag),1),B.a_G,A.cc(p,s,410)],q),B.o,B.m,B.p,0):A.bn(A.b([p],q),B.o,B.m,B.ag)
-return A.ic(s,B.y,A.bK(s,A.bK(s,A.d5(A.jQ(new A.db(new A.a7(0,n,0,1/0),q,s),B.a0,B.as),s,s),B.n,o,s,s,s,s,s,s,s,s,s),B.n,s,s,B.Ge,s,1/0,s,s,s,s,1/0),s,s,s)},
+return A.ic(s,B.y,A.bK(s,A.bK(s,A.d5(A.jQ(new A.db(new A.a7(0,n,0,1/0),q,s),B.a0,B.as),s,s),B.n,o,s,s,s,s,s,s,s,s,s),B.n,s,s,B.Gh,s,1/0,s,s,s,s,1/0),s,s,s)},
 Lc(a,b,c,d){var s=null
 return new A.b_(B.h7,A.i8(A.eW(c,s,s,s),new A.b_(B.qQ,A.U(b,s,s,s,s,s,s,s),s),new A.auq(a,d),s),s)}}
 A.aus.prototype={
@@ -105947,7 +105947,7 @@ s=A.bm(10)
 r=A.bm(10)
 q=A.dL(B.aA,1)
 p=t.p
-return A.bK(n,A.bv(A.b([B.a9x,B.nW,B.Me,A.fg(!1,s,!0,A.bK(n,A.bv(A.b([B.ND,B.hW,A.U(o.as,n,n,n,B.a56,n,n,n)],p),B.o,B.m,B.ag,0),B.n,n,n,new A.bt(B.JD,n,q,r,n,n,B.J),n,n,n,B.qV,n,n,n),n,!0,n,n,n,n,n,n,n,n,n,n,o.gapN(),n,n,n,n,n,n,n),B.cI,A.lj(B.mE,B.a6I,new A.aCL(o),A.hA(B.I,B.k,B.O,B.LD,new A.cG(A.bm(10),B.r),n,B.eT))],p),B.o,B.m,B.p,0),B.n,n,n,B.Gh,n,n,n,new A.ae(14,m.r.b+8,14,10),n,n,n)},
+return A.bK(n,A.bv(A.b([B.a9x,B.nW,B.Me,A.fg(!1,s,!0,A.bK(n,A.bv(A.b([B.ND,B.hW,A.U(o.as,n,n,n,B.a56,n,n,n)],p),B.o,B.m,B.ag,0),B.n,n,n,new A.bt(B.JD,n,q,r,n,n,B.J),n,n,n,B.qV,n,n,n),n,!0,n,n,n,n,n,n,n,n,n,n,o.gapN(),n,n,n,n,n,n,n),B.cI,A.lj(B.mE,B.a6I,new A.aCL(o),A.hA(B.I,B.k,B.O,B.LD,new A.cG(A.bm(10),B.r),n,B.eT))],p),B.o,B.m,B.p,0),B.n,n,n,B.Gg,n,n,n,new A.ae(14,m.r.b+8,14,10),n,n,n)},
 aeT(){var s,r=this,q=null,p=A.bm(22),o=A.dL(B.JZ,1),n=A.bm(11),m=A.bm(8),l=!r.x,k=l?B.k:B.y,j=A.bm(8),i=A.eW(B.ja,l?B.I:B.bT,q,15),h=t.p
 j=A.bU(A.fg(!1,m,!0,A.bK(q,A.bv(A.b([i,B.cI,A.U("Owner Sign In",q,q,q,A.dt(q,q,l?B.aj:B.bT,q,q,q,q,q,q,q,q,12,q,q,B.a3,q,q,!0,q,q,q,q,q,q,q,q),q,q,q)],h),B.o,B.dl,B.p,0),B.n,q,q,new A.bt(k,q,q,j,q,q,B.J),q,q,q,B.qR,q,q,q),q,!0,q,q,q,q,q,q,q,q,q,q,new A.aCu(r),q,q,q,q,q,q,q),1)
 k=A.bm(8)
@@ -106669,7 +106669,7 @@ f=A.b([A.lj(B.O5,B.a6m,new A.aDR(j,a,h),A.hA(B.JM,B.k,k,k,k,k,k)),B.nZ],f)
 if(j.fr.length!==0)f.push(A.mP(B.a6Q,new A.aDS(j,g,l.f,h,l.r,l.x,a),A.hA(B.I,B.k,k,k,k,k,k)))
 f.push(B.cI)
 f.push(A.aOW(B.a7g,new A.aDT(a),k))
-q.push(A.bK(k,A.bv(f,B.o,B.m,B.p,0),B.n,k,k,B.Gg,k,k,k,B.LI,k,k,k))
+q.push(A.bK(k,A.bv(f,B.o,B.m,B.p,0),B.n,k,k,B.Gf,k,k,k,B.LI,k,k,k))
 return A.aNR(k,B.aZ,new A.db(B.G6,A.bn(q,B.o,B.m,B.p),k),k,k,k,B.LK,B.Db,k,new A.cG(i,B.r),k)},
 $S:702}
 A.aDN.prototype={
@@ -112087,23 +112087,23 @@ B.Gc=new A.a7(0,1/0,52,1/0)
 B.Gd=new A.a7(280,1/0,0,1/0)
 B.p8=new A.a7(36,1/0,36,1/0)
 B.ii=new A.a7(1/0,1/0,1/0,1/0)
-B.Fy=new A.vJ("assets/images/login_bg.png",null,null)
+B.pI=new A.x(1,0.7411764705882353,0.7411764705882353,0.7411764705882353,B.h)
+B.FW=new A.aM(B.pI,0,B.x,-1)
+B.G0=new A.dZ(B.r,B.r,B.FW,B.r)
+B.J=new A.Om(0,"rectangle")
+B.Ge=new A.bt(null,null,B.G0,null,null,null,B.J)
+B.G_=new A.dZ(B.cM,B.r,B.r,B.r)
+B.Gf=new A.bt(null,null,B.G_,null,null,null,B.J)
+B.IQ=new A.x(1,0.9647058823529412,0.9450980392156862,0.9019607843137255,B.h)
+B.FY=new A.aM(B.aA,1.2,B.x,-1)
+B.FZ=new A.dZ(B.r,B.r,B.FY,B.r)
+B.Gg=new A.bt(B.IQ,null,B.FZ,null,null,null,B.J)
+B.Fy=new A.vJ("assets/images/clear_bg.png",null,null)
 B.Gj=new A.BE(2,"cover")
 B.cS=new A.x7(3,"noRepeat")
 B.cx=new A.rB(2,"medium")
 B.KA=new A.wt(B.Fy,null,B.Gj)
-B.J=new A.Om(0,"rectangle")
-B.Ge=new A.bt(null,B.KA,null,null,null,null,B.J)
-B.pI=new A.x(1,0.7411764705882353,0.7411764705882353,0.7411764705882353,B.h)
-B.FW=new A.aM(B.pI,0,B.x,-1)
-B.G0=new A.dZ(B.r,B.r,B.FW,B.r)
-B.Gf=new A.bt(null,null,B.G0,null,null,null,B.J)
-B.G_=new A.dZ(B.cM,B.r,B.r,B.r)
-B.Gg=new A.bt(null,null,B.G_,null,null,null,B.J)
-B.IQ=new A.x(1,0.9647058823529412,0.9450980392156862,0.9019607843137255,B.h)
-B.FY=new A.aM(B.aA,1.2,B.x,-1)
-B.FZ=new A.dZ(B.r,B.r,B.FY,B.r)
-B.Gh=new A.bt(B.IQ,null,B.FZ,null,null,null,B.J)
+B.Gh=new A.bt(null,B.KA,null,null,null,null,B.J)
 B.Gi=new A.BE(1,"contain")
 B.ij=new A.BE(6,"scaleDown")
 B.ik=new A.BF(0,"tight")
