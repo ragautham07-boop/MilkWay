@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1047366139609",
+    "project_id": "milkway-c0730",
+    "storage_bucket": "milkway-c0730.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1047366139609:android:ee443bc8bcd9fb184fc8c8",
+        "android_client_info": {
+          "package_name": "com.example.milk_route_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbjmUqM7UQ23gZyAOBuyizkhvjKgd52TU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
